@@ -148,6 +148,28 @@
         "windows",
         "android"
       ]
+    },
+    {
+      "id": "Grader",
+      "name": "일괄채점기",
+      "site": "grader",
+      "category": "app",
+      "desc": "문제집 답지를 사진으로 옮기고 여러 문항을 한 번에 채점 — 틀린 문항은 정답과 함께",
+      "platforms": [
+        "android"
+      ],
+      "beta": true,
+      "icon": "icons/grader.png",
+      "points": [
+        "답지 사진에서 정답 옮기기 (기기 안에서 처리)",
+        "푼 지면 사진 일괄 채점 (Claude API 키 필요)",
+        "틀린 문항 + 정답 먼저, 오답 노트"
+      ],
+      "tags": [
+        "Android",
+        "채점",
+        "베타"
+      ]
     }
   ]
 }
