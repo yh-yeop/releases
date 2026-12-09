@@ -170,6 +170,28 @@
         "채점",
         "베타"
       ]
+    },
+    {
+      "id": "ScribdDL",
+      "name": "ScribdDL",
+      "site": "scribddl",
+      "category": "app",
+      "desc": "Scribd 문서를 화면에 보이는 그대로 PDF로 저장",
+      "platforms": [
+        "windows"
+      ],
+      "beta": true,
+      "icon": "icons/scribddl.png",
+      "points": [
+        "문서 주소를 붙여 넣고 한 번에 PDF로 저장",
+        "브라우저에 표시되는 페이지만 저장 — 잠긴 페이지는 건너뜀",
+        "로그인은 창에서 직접, 세션만 기억"
+      ],
+      "tags": [
+        "Windows",
+        "PDF",
+        "베타"
+      ]
     }
   ]
 }
