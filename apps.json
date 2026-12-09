@@ -192,6 +192,29 @@
         "PDF",
         "베타"
       ]
+    },
+    {
+      "id": "ScribdDL-Android",
+      "name": "ScribdDL (Android)",
+      "site": "scribddl-android",
+      "category": "app",
+      "desc": "Scribd 문서를 화면에 보이는 그대로 PDF로 저장",
+      "platforms": [
+        "android"
+      ],
+      "beta": true,
+      "page": "https://yh-yeop.github.io/#p/scribddl",
+      "icon": "icons/scribddl.png",
+      "points": [
+        "앱 안에서 문서를 열고 한 번에 PDF로 저장",
+        "브라우저의 [공유]로 주소 넘겨 열기",
+        "표시되는 페이지만 저장 — 잠긴 페이지는 건너뜀"
+      ],
+      "tags": [
+        "Android",
+        "PDF",
+        "베타"
+      ]
     }
   ]
 }
