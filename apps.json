@@ -215,6 +215,17 @@
         "PDF",
         "베타"
       ]
+    },
+    {
+      "id": "Hub",
+      "name": "yeop 광장",
+      "site": "hub",
+      "category": "app",
+      "desc": "내 앱 · 게임을 한곳에서 받고 · 업데이트하고 · 실행하는 스토어",
+      "platforms": [
+        "windows"
+      ],
+      "icon": "https://yh-yeop.github.io/assets/icons/site-192.png"
     }
   ]
 }
