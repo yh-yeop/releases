@@ -21,7 +21,8 @@
         "android"
       ],
       "page": "https://yh-yeop.github.io/#p/ytdl",
-      "icon": "https://yh-yeop.github.io/assets/icons/ytdl.png"
+      "icon": "https://yh-yeop.github.io/assets/icons/ytdl.png",
+      "package": "com.yhyeop.ytdl"
     },
     {
       "id": "MP3Checker",
@@ -43,7 +44,8 @@
         "android"
       ],
       "page": "https://yh-yeop.github.io/#p/mp3",
-      "icon": "https://yh-yeop.github.io/assets/icons/mp3.png"
+      "icon": "https://yh-yeop.github.io/assets/icons/mp3.png",
+      "package": "com.yhyeop.mp3checker"
     },
     {
       "id": "Tododoo",
@@ -54,7 +56,8 @@
       "platforms": [
         "windows",
         "android"
-      ]
+      ],
+      "package": "io.github.yhyeop.tododoo"
     },
     {
       "id": "Fracture",
@@ -147,7 +150,8 @@
       "platforms": [
         "windows",
         "android"
-      ]
+      ],
+      "package": "io.github.yh_yeop.meso_calcul"
     },
     {
       "id": "Grader",
@@ -169,7 +173,8 @@
         "Android",
         "채점",
         "베타"
-      ]
+      ],
+      "package": "com.yhyeop.grader"
     },
     {
       "id": "ScribdDL",
@@ -214,7 +219,8 @@
         "Android",
         "PDF",
         "베타"
-      ]
+      ],
+      "package": "com.yhyeop.scribddl"
     },
     {
       "id": "Hub",

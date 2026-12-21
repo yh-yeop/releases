@@ -144,6 +144,7 @@ export function indexEntry(app, releases, base) {
     page: page ?? (site ? `https://yh-yeop.github.io/#p/${site}` : null),
     icon: app.icon ? (/^https:\/\//.test(app.icon) ? app.icon : `${base}/${app.icon}`) : null,
     ...(points ? { points } : {}), ...(tags ? { tags } : {}),
+    ...(app.package ? { package: app.package } : {}),
     list_url: `https://github.com/yh-yeop/releases/releases?q=${encodeURIComponent(id)}&expanded=true`,
     manifest: `${base}/apps/${id}/manifest.json`,
     stable: brief(stable), pre: newerPre ? brief(pre) : null,

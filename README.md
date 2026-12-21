@@ -76,6 +76,7 @@ node --test tools/*.test.mjs        # 규칙 함수 테스트
 | `page` | | 소개 페이지 주소 (없으면 `https://yh-yeop.github.io/#p/<site>`) |
 | `icon` | | 이 저장소의 `icons/` 안 경로 또는 `https://` 주소 — 사이트 카드 아이콘 |
 | `points` · `tags` | | 사이트 카드의 특징 줄 · 태그 |
+| `package` | | Android 패키지 이름 (`applicationId`). yeop 광장 Android판이 설치 여부 · 버전을 확인하고 실행할 때 쓴다 |
 
 ## 배포 규칙
 

@@ -92,3 +92,8 @@ test('규칙 검사', () => {
   assert.match(w, /Fracture-v0\.9\.01-beta: 버전 숫자에 앞자리 0/)
   assert.match(w, /Fracture-v0\.9\.01-beta: 버전에 꼬리표가 있는데 정식 릴리스임/)
 })
+
+test('indexEntry: Android 패키지 이름(package)을 넘긴다', () => {
+  assert.equal(indexEntry({ id: 'X', name: 'X', package: 'com.example.x' }, [], 'https://b').package, 'com.example.x')
+  assert.equal('package' in indexEntry({ id: 'X', name: 'X' }, [], 'https://b'), false)
+})
