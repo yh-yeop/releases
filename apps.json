@@ -120,6 +120,16 @@
       "page": "https://yh-yeop.github.io/p/talicraft/"
     },
     {
+      "id": "Dawncraft",
+      "name": "새벽크래프트",
+      "site": "dawncraft",
+      "category": "minecraft",
+      "desc": "2027년 첫 해돋이를 함께 보는 새해맞이 Fabric 모드팩 (Minecraft 26.3)",
+      "platforms": [
+        "minecraft"
+      ]
+    },
+    {
       "id": "MCServerManager",
       "name": "마인크래프트 서버 관리",
       "site": "mcserver",
@@ -135,7 +145,7 @@
       "name": "모드팩 업데이트",
       "site": "modpackupdater",
       "category": "minecraft",
-      "desc": "Modrinth App 인스턴스를 그대로 둔 채 탈리 · 산업 · 피싱크래프트를 새 버전으로",
+      "desc": "Modrinth App 인스턴스를 그대로 둔 채 탈리 · 산업 · 피싱 · 새벽크래프트를 새 버전으로",
       "platforms": [
         "windows"
       ],
